@@ -59,7 +59,8 @@ This is done by copying the provided `dev.decrypt.private.php` file into `config
 
 Verify the success of this step by running the following command:
 ```shell
-docker compose exec app bin/console secrets:list [--reveal]
+docker compose exec app bin/console secrets:decrypt --force
+docker compose exec app bin/console secrets:list --reveal
 ```
 
 You should see the `OPENAI_API_KEY` in the list of secrets.
